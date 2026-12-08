@@ -1,0 +1,27 @@
+# Rahsia dan tetapan tempatan
+.env
+.env.*
+!.env.example
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+*.log
+npm-debug.log*
+
+# Python (jika FastAPI dipilih)
+__pycache__/
+.venv/
+*.pyc
+
+# Sistem dan editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Supabase tempatan
+supabase/.temp/
