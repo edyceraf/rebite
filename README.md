@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="ReBite" width="520">
+</p>
+
 # ReBite
 
 Makanan lebihan yang masih elok, pada harga lebih rendah. Pelanggan tempah melalui aplikasi dan ambil sendiri di kedai.
