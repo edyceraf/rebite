@@ -29,6 +29,7 @@ Makanan lebihan yang masih elok, pada harga lebih rendah. Pelanggan tempah melal
 | 09 | [Bajet kos sifar](docs/09-bajet-kos-sifar.md) | Apa yang percuma dan bila kos mula masuk |
 | 10 | [Panduan pemula](docs/10-panduan-pemula.md) | Setup komputer dan akaun, langkah demi langkah |
 | 11 | [Pelancaran dan pitching](docs/11-pelancaran-dan-pitching.md) | Rintis 10 peniaga, metrik, laluan MARA/YPU |
+| 12 | [Rintis tanpa kod](docs/12-rintis-tanpa-kod.md) | Uji permintaan 2–4 minggu dengan WhatsApp dan Google Form sebelum coding |
 
 ## Keputusan
 | ADR | Tajuk | Status |
@@ -38,6 +39,7 @@ Makanan lebihan yang masih elok, pada harga lebih rendah. Pelanggan tempah melal
 | [0003](docs/keputusan/0003-stack-teknikal.md) | Stack teknikal | Menunggu keputusan |
 
 ## Langkah seterusnya
-1. Pilih stack dalam [ADR 0003](docs/keputusan/0003-stack-teknikal.md).
-2. Ikut [panduan pemula](docs/10-panduan-pemula.md) untuk sediakan komputer dan akaun percuma.
-3. Semak sama ada nama "ReBite" tersedia (SSM, domain, kedai aplikasi) sebelum pelancaran awam.
+1. Jalankan [rintis tanpa kod](docs/12-rintis-tanpa-kod.md) selama 2–4 minggu untuk uji permintaan.
+2. Pilih stack dalam [ADR 0003](docs/keputusan/0003-stack-teknikal.md).
+3. Ikut [panduan pemula](docs/10-panduan-pemula.md) untuk sediakan komputer dan akaun percuma.
+4. Semak sama ada nama "ReBite" tersedia (SSM, domain, kedai aplikasi) sebelum pelancaran awam.
